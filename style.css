@@ -524,3 +524,12 @@ table.data tr.hl td:first-child{color:var(--accent)}
 .mt-20{margin-top:20px}
 .center{text-align:center}
 .nowrap{white-space:nowrap}
+
+/* --- site network: more free tools --- */
+.more-tools{border:1px solid var(--line);border-radius:var(--radius-sm);background:var(--surface-2);padding:16px 18px;margin:0 0 26px}
+.more-tools h4{font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0 0 9px}
+.mt-links{display:flex;flex-wrap:wrap;gap:6px 20px}
+.mt-links a{font-size:13.5px;color:var(--ink-2);text-decoration:none;padding:2px 0;border-bottom:1px solid transparent;display:inline-block}
+.mt-links a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+.mt-links .mt-kit{color:var(--accent);font-weight:700}
+.mt-links .mt-book{font-weight:700}
