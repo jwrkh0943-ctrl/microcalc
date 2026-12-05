@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>YouTube Shorts Payout to Bank Calculator (2026) — Net KRW after fees | MicroCalc</title>
+<meta name="description" content="Turn monthly Shorts views into the money that actually lands in your bank: 45% creator share, US withholding, wire fee and FX spread, plus the views you need just to cover the bank fee.">
+<link rel="canonical" href="https://jwrkh0943-ctrl.github.io/microcalc/youtube-shorts-payout-calculator.html">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#dc2626">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MicroCalc">
+<meta property="og:title" content="YouTube Shorts payout to bank — what actually lands">
+<meta property="og:description" content="From views to won in your account: creator share, US withholding, wire fee, FX spread, the $100 payout threshold and the break-even view count.">
+<meta property="og:url" content="https://jwrkh0943-ctrl.github.io/microcalc/youtube-shorts-payout-calculator.html">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://jwrkh0943-ctrl.github.io/microcalc/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css?v=20261130">
+<style>:root{--accent:#dc2626;--accent-2:#f87171}
+.wf-row{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center;padding:9px 0;border-bottom:1px dashed var(--line);font-size:13.5px}
+.wf-row:last-child{border-bottom:0}
+.wf-row b{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.wf-row.minus b{color:var(--bad)}
+.wf-row.final{border-top:1px solid var(--line-strong);margin-top:4px;padding-top:12px;font-weight:700}
+.wf-bar{height:8px;border-radius:4px;background:var(--accent-soft);overflow:hidden;margin-top:6px}
+.wf-bar i{display:block;height:100%;background:var(--accent)}
+.tbl-note{font-size:12px;color:var(--muted);margin-top:8px;line-height:1.6}
+table.data.facts{min-width:0;table-layout:fixed}
+table.data.facts th,table.data.facts td{white-space:normal;vertical-align:top;text-align:left}
+table.data.facts th:nth-child(1){width:18%}
+table.data.facts th:nth-child(2){width:33%}
+table.data.facts th:nth-child(3){width:35%}
+table.data.facts th:nth-child(4){width:14%}
+table.data.facts td{font-family:var(--font);font-size:12.5px;line-height:1.55;color:var(--ink-2)}
+table.data.facts td:first-child{font-weight:650;color:var(--ink)}
+.facts a{color:var(--accent);word-break:break-word}
+@media (max-width:640px){table.data.facts{table-layout:auto}.facts th:nth-child(n){width:auto}}
+@media (max-width:430px){#calculator .grid-2{grid-template-columns:minmax(0,1fr)}}
+.mix-head,.mix-row{display:grid;grid-template-columns:minmax(0,1fr) 88px 92px;gap:8px;align-items:center}
+.mix-head{font-size:10.5px;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);font-weight:750;padding:0 2px 6px}
+.mix-head span:nth-child(n+2){text-align:right}
+.mix-row{padding:7px 0;border-top:1px solid var(--line)}
+.mix-row input{width:100%;box-sizing:border-box;padding:8px 9px;border:1px solid var(--line);border-radius:9px;background:var(--surface);color:var(--ink);font:inherit;font-size:13.5px}
+.mix-unit{display:flex;align-items:center;justify-content:flex-end;gap:4px;font-size:12.5px;color:var(--muted)}
+.mix-unit .mix-share{width:52px;text-align:right}
+.mix-unit .mix-rpm{width:64px;text-align:right}
+@media (max-width:430px){
+ .mix-head{display:none}
+ .mix-row{grid-template-columns:1fr 1fr;gap:6px;padding:10px 0}
+ .mix-row .mix-name{grid-column:1/-1}
+ .mix-unit{justify-content:flex-start}
+}
+@media print{
+  .site-header,.site-footer,.mobile-bar,.nav,.theme-toggle,.ad-slot,.more-tools,.related,.promo,.chips,.rs-modal-bg,.rs-hook,.rs-bar,.rs-inline{display:none!important}
+  body{background:#fff}
+  .result{position:static;box-shadow:none;break-inside:avoid}
+  .calc-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "YouTube Shorts Payout to Bank Calculator",
+      "url": "https://jwrkh0943-ctrl.github.io/microcalc/youtube-shorts-payout-calculator.html",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "Any web browser",
+      "inLanguage": "en",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "description": "Converts monthly YouTube Shorts views into net take-home pay: 45% Shorts creator share, US withholding on US-viewer earnings, AdSense's $100 threshold, wire fees and FX spread, ending in net KRW."
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "MicroCalc", "item": "https://jwrkh0943-ctrl.github.io/microcalc/" },
+        { "@type": "ListItem", "position": 2, "name": "YouTube Shorts payout to bank", "item": "https://jwrkh0943-ctrl.github.io/microcalc/youtube-shorts-payout-calculator.html" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "Is the 45% Shorts share taken before or after music licensing?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Before you are allocated anything, Shorts Feed ad revenue is pooled and split with music partners. A Short with no music sends all of its associated revenue into the Creator Pool, one track sends half, two tracks send a third. Your allocation is your share of eligible engaged views in each country, and you keep 45% of that allocation — the same 45% whether you used music or not." } },
+        { "@type": "Question", "name": "Why is the amount in my bank so much smaller than the USD figure in YouTube Studio?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Three things happen between Studio and your account. US withholding is taken from the part of your revenue earned by US viewers, your bank charges a receiving fee for the incoming wire, and the won you get is converted at the bank's telegraphic transfer buying rate, which sits about 1% below the published base rate. On a small monthly payout the fixed wire fee alone can take 5% or more." } },
+        { "@type": "Question", "name": "How much does a Korean bank take to receive an AdSense wire?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Typically ₩5,000 to ₩10,000 per incoming wire. Hana charges nothing up to $100 and ₩5,000 up to $5,000; Shinhan waives it under $100 and charges ₩10,000 above; Woori charges ₩10,000 at a branch and ₩5,000 through internet banking. An intermediary bank in the payment route can also deduct its own fee, which is not fixed in advance." } },
+        { "@type": "Question", "name": "Does the $100 threshold apply before or after US withholding?",
+          "acceptedAnswer": { "@type": "Answer", "text": "After. Your AdSense for YouTube balance is built from finalized earnings that already have any US withholding and invalid-traffic adjustments removed. The balance on the 20th has to reach $100 in your account currency, and payment is issued between the 21st and the 26th of that month." } },
+        { "@type": "Question", "name": "Do I pay Korean tax on YouTube ad revenue too?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Google does not withhold Korean income tax — the only tax taken at source is the US withholding on US-viewer earnings. In Korea the income is reported by you, normally as business or other income on your annual return, so the 3.3% often quoted for platform work is a reserve you set aside, not a deduction you will see on the AdSense statement. Put your own rate in the local tax field." } },
+        { "@type": "Question", "name": "How many views do I need before the wire fee stops eating the payout?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Divide the fixed fee by your net revenue per view. At a $0.15 Shorts RPM, 10% US withholding on a 35% US audience and a $7 receiving fee, you need about 48,000 views in the month just to clear the fee. The calculator prints this number for your own inputs under 'Bank-fee break-even'." } }
+      ]
+    }
+  ]
+}
+</script>
+  <script async src="https://jwrkh0943-ctrl.github.io/ga4.js"></script>
+</head>
+<body>
+<a class="sr-only" href="#calculator">Skip to calculator</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html" aria-label="MicroCalc home">
+      <span class="brand-mark" aria-hidden="true">∑</span>
+      <span class="brand-name">Micro<b>Calc</b></span>
+    </a>
+    <nav class="nav" aria-label="Calculators">
+      <a href="etsy-fee-calculator.html">Etsy</a>
+      <a href="pod-margin-calculator.html">Print on demand</a>
+      <a href="twitch-bits-to-usd.html">Twitch</a>
+      <a href="tiktok-coins-to-usd.html">TikTok</a>
+      <a href="youtube-rpm-calculator.html">YouTube RPM</a>
+      <a href="youtube-shorts-payout-calculator.html">Shorts payout</a>
+    </nav>
+    <button class="theme-toggle" type="button" aria-label="Switch theme">
+      <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5Z"/></svg>
+    </button>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <span class="kicker"><span class="dot"></span>Take-home · YouTube Shorts</span>
+    <h1 class="title">A million Shorts views is a number in Studio. <em>The won in your bank is a smaller one.</em></h1>
+    <p class="lede">Between the two sit the 45% creator share, US withholding on American viewers, your bank's receiving fee and the rate it uses to turn dollars into won. This calculator walks that whole path and stops at the only figure that matters: what arrives in your account.</p>
+    <p class="note-inline" style="margin-top:12px;color:var(--muted)">Already know your RPM? Our <a href="youtube-rpm-calculator.html">Shorts vs long-form RPM calculator</a> compares what each format earns per view. This page answers the next question — what survives the trip to your bank account.</p>
+    <div class="hero-meta">
+      <span class="pill"><svg viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>Shorts 45% / long-form 55%</span>
+      <span class="pill"><svg viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg>US withholding by audience share</span>
+      <span class="pill"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4.2-2.9 7.6-7 9-4.1-1.4-7-4.8-7-9V6l7-3Z"/></svg>Wire fee, FX spread, $100 threshold</span>
+    </div>
+  </section>
+
+  <div class="calc-grid" id="calculator">
+    <form class="card" id="payoutForm" autocomplete="off" novalidate>
+      <div class="card-head">
+        <h2>Your month</h2>
+        <p>Use engaged views and RPM from YouTube Studio. Everything is computed in your browser and nothing is sent anywhere.</p>
+        <div class="chips">
+          <button class="chip" type="button" data-preset="kr-shorts">Korean channel · Shorts</button>
+          <button class="chip" type="button" data-preset="us-shorts">US-heavy audience · Shorts</button>
+          <button class="chip" type="button" data-preset="kr-long">Korean channel · long-form</button>
+        </div>
+      </div>
+      <div class="card-body">
+
+        <fieldset>
+          <legend><span class="step">1</span>Views, format, RPM</legend>
+          <div class="grid-2">
+            <div class="field">
+              <label for="views">Engaged views this month</label>
+              <div class="input-wrap"><input id="views" type="number" inputmode="numeric" min="0" step="10000" value="1000000"><span class="unit">views</span></div>
+            </div>
+            <div class="field">
+              <label for="rpm">Creator RPM <span class="opt">revenue per 1,000 views, after YouTube's share</span></label>
+              <div class="input-wrap has-prefix"><span class="unit-left">$</span><input id="rpm" type="number" inputmode="decimal" min="0" step="0.01" value="0.15"></div>
+            </div>
+          </div>
+          <div class="chips" style="margin-top:12px" role="group" aria-label="Content format">
+            <button class="chip" type="button" data-type="shorts" aria-pressed="true">Shorts — keep 45%</button>
+            <button class="chip" type="button" data-type="long" aria-pressed="false">Long-form — keep 55%</button>
+          </div>
+
+          <details class="assume" style="margin-top:14px">
+            <summary>Work from your uploads instead of a monthly total</summary>
+            <div class="assume-body">
+              <div class="grid-2">
+                <div class="field">
+                  <label for="perShort">Average views per Short</label>
+                  <div class="input-wrap"><input id="perShort" type="number" inputmode="numeric" min="0" step="1000" value="25000"><span class="unit">views</span></div>
+                </div>
+                <div class="field">
+                  <label for="perMonth">Shorts published per month</label>
+                  <div class="input-wrap"><input id="perMonth" type="number" inputmode="numeric" min="0" step="1" value="40"><span class="unit">Shorts</span></div>
+                </div>
+              </div>
+              <p class="note-inline" style="margin-top:10px;color:var(--muted)">Total = <b id="uploadTotal" style="color:var(--ink)">1,000,000</b> views. Only views of monetized Shorts that follow the advertiser-friendly guidelines count.</p>
+              <button class="chip" type="button" id="useUploads" style="margin-top:8px">Use this total</button>
+            </div>
+          </details>
+
+          <details class="assume">
+            <summary>Don't have an RPM yet? Build one from CPM</summary>
+            <div class="assume-body">
+              <div class="grid-2">
+                <div class="field">
+                  <label for="cpm">Advertiser CPM <span class="opt">per 1,000 impressions</span></label>
+                  <div class="input-wrap has-prefix"><span class="unit-left">$</span><input id="cpm" type="number" inputmode="decimal" min="0" step="0.5" value="8"></div>
+                </div>
+                <div class="field">
+                  <label for="adShare">Views that showed an ad <span class="opt">≈53% on long-form</span></label>
+                  <div class="input-wrap"><input id="adShare" type="number" inputmode="decimal" min="0" max="100" step="1" value="53"><span class="unit">%</span></div>
+                </div>
+              </div>
+              <p class="note-inline" style="margin-top:10px;color:var(--muted)">Implied RPM = CPM × ad-showing share × your creator share → <b id="cpmOut" style="color:var(--ink)">—</b>. For Shorts this is only a planning shortcut: Shorts feed ads are pooled, not sold against your individual view.</p>
+              <button class="chip" type="button" id="useCpm" style="margin-top:8px">Use this RPM</button>
+            </div>
+          </details>
+
+          <details class="assume">
+            <summary>Build one from a viewer-country mix</summary>
+            <div class="assume-body">
+              <div id="mixTable">
+              <div class="mix-head"><span>Audience</span><span>Share of views</span><span>RPM</span></div>
+              <div class="mix-row">
+                <input type="text" class="mix-name" value="United States" aria-label="Audience 1">
+                <span class="mix-unit"><input type="number" class="mix-share" min="0" max="100" step="1" value="30" aria-label="Share 1">%</span>
+                <span class="mix-unit">$<input type="number" class="mix-rpm" min="0" step="0.01" value="0.30" aria-label="RPM 1"></span>
+              </div>
+              <div class="mix-row">
+                <input type="text" class="mix-name" value="South Korea" aria-label="Audience 2">
+                <span class="mix-unit"><input type="number" class="mix-share" min="0" max="100" step="1" value="20" aria-label="Share 2">%</span>
+                <span class="mix-unit">$<input type="number" class="mix-rpm" min="0" step="0.01" value="0.18" aria-label="RPM 2"></span>
+              </div>
+              <div class="mix-row">
+                <input type="text" class="mix-name" value="Japan" aria-label="Audience 3">
+                <span class="mix-unit"><input type="number" class="mix-share" min="0" max="100" step="1" value="10" aria-label="Share 3">%</span>
+                <span class="mix-unit">$<input type="number" class="mix-rpm" min="0" step="0.01" value="0.18" aria-label="RPM 3"></span>
+              </div>
+              <div class="mix-row">
+                <input type="text" class="mix-name" value="India" aria-label="Audience 4">
+                <span class="mix-unit"><input type="number" class="mix-share" min="0" max="100" step="1" value="25" aria-label="Share 4">%</span>
+                <span class="mix-unit">$<input type="number" class="mix-rpm" min="0" step="0.01" value="0.01" aria-label="RPM 4"></span>
+              </div>
+              <div class="mix-row">
+                <input type="text" class="mix-name" value="Other" aria-label="Audience 5">
+                <span class="mix-unit"><input type="number" class="mix-share" min="0" max="100" step="1" value="15" aria-label="Share 5">%</span>
+                <span class="mix-unit">$<input type="number" class="mix-rpm" min="0" step="0.01" value="0.08" aria-label="RPM 5"></span>
+              </div>
+            </div>
+              <p class="note-inline" style="margin-top:10px;color:var(--muted)">Blended RPM ≈ <b id="mixOut" style="color:var(--ink)">—</b>. Shares are normalised to 100%; the country RPMs are editable estimates from third-party channel samples, not official rates.</p>
+              <button class="chip" type="button" id="useMix" style="margin-top:8px">Use blended RPM</button>
+            </div>
+          </details>
+        </fieldset>
+
+        <fieldset>
+          <legend><span class="step">2</span>Tax taken before it reaches you</legend>
+          <div class="grid-2">
+            <div class="field">
+              <label for="usShare">Share of revenue from US viewers <span class="opt">Geo report in Studio</span></label>
+              <div class="input-wrap"><input id="usShare" type="number" inputmode="decimal" min="0" max="100" step="1" value="35"><span class="unit">%</span></div>
+            </div>
+            <div class="field">
+              <label for="whRate">US withholding rate <span class="opt">AdSense → Manage tax info</span></label>
+              <div class="input-wrap"><input id="whRate" type="number" inputmode="decimal" min="0" max="40" step="1" value="10"><span class="unit">%</span></div>
+            </div>
+          </div>
+          <div class="chips" style="margin-top:12px" role="group" aria-label="Withholding presets">
+            <button class="chip" type="button" data-wh="10">10% — Korea, copyright royalties</button>
+            <button class="chip" type="button" data-wh="30">30% — no treaty claimed</button>
+            <button class="chip" type="button" data-wh="24">24% — no tax info filed</button>
+          </div>
+          <p class="note-inline" style="margin-top:10px;color:var(--muted)">Google withholds tax only on earnings from viewers in the US, at a rate between 0% and 30% depending on your country and tax form. The rate that applies to you is printed in your AdSense payment settings — use that number, not a blog post.</p>
+          <div class="grid-2" style="margin-top:14px">
+            <div class="field">
+              <label for="localRate">Local income-tax set-aside <span class="opt">not withheld by Google</span></label>
+              <div class="input-wrap"><input id="localRate" type="number" inputmode="decimal" min="0" max="60" step="0.1" value="0"><span class="unit">%</span></div>
+            </div>
+            <div class="field">
+              <label>&nbsp;</label>
+              <div class="chips">
+                <button class="chip" type="button" data-local="0">None</button>
+                <button class="chip" type="button" data-local="3.3">3.3%</button>
+                <button class="chip" type="button" data-local="6">6%</button>
+              </div>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend><span class="step">3</span>The trip to your bank</legend>
+          <div class="grid-2">
+            <div class="field">
+              <label for="fixedFee">Receiving fee <span class="opt">per incoming wire</span></label>
+              <div class="input-wrap has-prefix"><span class="unit-left">$</span><input id="fixedFee" type="number" inputmode="decimal" min="0" step="1" value="7"><span class="unit">USD</span></div>
+            </div>
+            <div class="field">
+              <label for="midFee">Intermediary bank fee <span class="opt">if one is deducted</span></label>
+              <div class="input-wrap has-prefix"><span class="unit-left">$</span><input id="midFee" type="number" inputmode="decimal" min="0" step="1" value="0"><span class="unit">USD</span></div>
+            </div>
+          </div>
+          <div class="grid-3" style="margin-top:10px">
+            <div class="field">
+              <label for="pctFee">Percentage fee</label>
+              <div class="input-wrap"><input id="pctFee" type="number" inputmode="decimal" min="0" max="10" step="0.1" value="0"><span class="unit">%</span></div>
+            </div>
+            <div class="field">
+              <label for="spread">FX spread</label>
+              <div class="input-wrap"><input id="spread" type="number" inputmode="decimal" min="0" max="10" step="0.01" value="1"><span class="unit">%</span></div>
+            </div>
+            <div class="field">
+              <label for="fxRate">USD → KRW</label>
+              <div class="input-wrap"><input id="fxRate" type="number" inputmode="numeric" min="0" step="1" value="1320"><span class="unit">₩</span></div>
+            </div>
+          </div>
+          <div class="chips" style="margin-top:12px" role="group" aria-label="Spread presets">
+            <button class="chip" type="button" data-spread="1">1.0% — telegraphic transfer</button>
+            <button class="chip" type="button" data-spread="1.75">1.75% — cash rate</button>
+            <button class="chip" type="button" data-spread="0.4">0.4% — preferred rate</button>
+          </div>
+          <div class="grid-2" style="margin-top:14px">
+            <div class="field">
+              <label for="balance">AdSense balance today <span class="opt">for the $100 threshold</span></label>
+              <div class="input-wrap has-prefix"><span class="unit-left">$</span><input id="balance" type="number" inputmode="decimal" min="0" step="1" value="0"><span class="unit">USD</span></div>
+            </div>
+          </div>
+          <p class="note-inline" style="margin-top:10px;color:var(--muted)">In Korea a receiving fee is usually ₩5,000–₩10,000 (≈$4–$8) and the telegraphic transfer buying rate sits about 0.96–1.0% below the base rate. Your bank's own screen is the final word.</p>
+        </fieldset>
+
+      </div>
+    </form>
+
+    <aside class="result" id="resultCard" aria-live="polite" aria-atomic="true">
+      <div class="result-head">
+        <span class="rlabel">Lands in your bank</span>
+        <span class="live"><i></i>Live</span>
+      </div>
+      <div class="hero-num" id="outNetKRW">₩0</div>
+      <div class="hero-sub" id="outNetSub">after US withholding, wire fee and FX spread</div>
+      <div class="result-rows">
+        <div class="rrow"><span>Implied gross ad revenue</span><b id="rGross">$0.00</b></div>
+        <div class="rrow"><span>YouTube's share</span><b id="rPlatform">−$0.00</b></div>
+        <div class="rrow"><span>Your creator share (<span id="rShareLbl">45%</span>)</span><b id="rCreator">$0.00</b></div>
+        <div class="rrow"><span>US withholding</span><b id="rTaxUS">−$0.00</b></div>
+        <div class="rrow"><span>Local tax set aside</span><b id="rTaxLocal">−$0.00</b></div>
+        <div class="rrow"><span>Bank fees</span><b id="rBank">−$0.00</b></div>
+        <div class="rrow"><span>FX spread</span><b id="rFx">−$0.00</b></div>
+        <div class="rrow total"><span>Net in USD</span><b id="rNetUSD">$0.00</b></div>
+      </div>
+      <div class="mini-grid">
+        <div class="mini"><div class="k">Per 1,000 views</div><div class="v" id="mPer1kKRW">₩0</div></div>
+        <div class="mini"><div class="k">Per 1,000 views (USD)</div><div class="v" id="mPer1kUSD">$0.00</div></div>
+        <div class="mini"><div class="k">Share of RPM kept</div><div class="v" id="mKeep">—</div></div>
+        <div class="mini"><div class="k">To the $100 payout</div><div class="v" id="mThreshold">—</div></div>
+      </div>
+      <div class="result-foot">
+        <p class="note-inline" id="verdict">—</p>
+        <button class="mb-btn" type="button" id="printBtn" style="margin-top:10px;width:100%;border:1px solid rgba(255,255,255,.18);background:transparent;color:var(--panel-text)">Print / save as PDF</button>
+      </div>
+    </aside>
+  </div>
+
+  <section class="section-block">
+    <div class="section-head">
+      <div>
+        <h2>What your views are worth, after everything</h2>
+        <p>The same audience, the same deductions, at six sizes of channel.</p>
+      </div>
+    </div>
+    <div class="table-wrap">
+      <table class="data">
+        <thead><tr><th>Monthly views</th><th>Creator revenue</th><th>Net USD</th><th>Net KRW</th></tr></thead>
+        <tbody id="worthBody"></tbody>
+      </table>
+    </div>
+    <p class="tbl-note">Fixed fees do not scale with the check: the $7 wire fee costs 10 views' worth on a big month and 5% of the payout on a small one. That is why the break-even view count below matters more than the RPM alone.</p>
+  </section>
+
+  <section class="section-block two-col">
+    <div>
+      <div class="section-head"><div><h2>Where the money goes</h2><p>The order of deductions, and which ones you can change.</p></div></div>
+      <div class="prose">
+        <div class="wf-row"><span>Advertiser spend behind your views (implied)</span><b id="wfGross">$0.00</b></div>
+        <div class="wf-row minus"><span>YouTube's share of the pool or watch page</span><b id="wfPlatform">−$0.00</b></div>
+        <div class="wf-row"><span>Allocated to you</span><b id="wfCreator">$0.00</b></div>
+        <div class="wf-row minus"><span>US withholding on US-viewer revenue</span><b id="wfTaxUS">−$0.00</b></div>
+        <div class="wf-row minus"><span>Wire + intermediary + percentage fees</span><b id="wfBank">−$0.00</b></div>
+        <div class="wf-row minus"><span>FX spread</span><b id="wfFx">−$0.00</b></div>
+        <div class="wf-row final"><span>Into your account</span><b id="wfNet">₩0</b></div>
+        <div class="wf-bar"><i id="wfBar" style="width:0%"></i></div>
+        <p class="tbl-note" id="wfNote">Your creator share is the bar above, as a percentage of the gross ad revenue behind your views.</p>
+      </div>
+    </div>
+    <div>
+      <div class="section-head"><div><h2>Bank-fee break-even</h2><p>The view count that only pays the bank.</p></div></div>
+      <div class="prose">
+        <div class="wf-row"><span>Views needed to clear the fixed fees</span><b id="beViews">—</b></div>
+        <div class="wf-row"><span>RPM needed at your current views</span><b id="beRpm">—</b></div>
+        <div class="wf-row"><span>Revenue needed before fees</span><b id="beRev">—</b></div>
+        <div class="wf-row"><span>Cost of getting paid, as % of net</span><b id="beCost">—</b></div>
+        <p class="tbl-note">Below the first number the check is mostly paying for the wire. The usual fix is not more RPM but leaving the balance to accumulate: AdSense rolls a sub-$100 balance into the next month instead of sending it, so the fixed fee is paid once per payout, not once per month.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-block">
+    <div class="section-head"><div><h2>Facts this calculator is built on</h2><p>Checked against the platforms' own pages on 5 December 2026.</p></div></div>
+    <div class="table-wrap">
+      <table class="data facts">
+        <thead><tr><th>Item</th><th>What we use</th><th>Official source</th><th>Checked</th></tr></thead>
+        <tbody>
+          <tr><td>Shorts creator share</td><td>45% of your Creator Pool allocation</td><td><a href="https://support.google.com/youtube/answer/72902?hl=en" target="_blank" rel="noopener">YouTube Help — partner earnings</a>; <a href="https://www.youtube.com/creators/earn/ads-and-premium/" target="_blank" rel="noopener">YouTube for Creators</a></td><td>2026-12-05</td></tr>
+          <tr><td>Long-form creator share</td><td>55% of net ad revenue on the watch page</td><td><a href="https://support.google.com/youtube/answer/72902?hl=en" target="_blank" rel="noopener">YouTube Help — partner earnings</a></td><td>2026-12-05</td></tr>
+          <tr><td>AdSense payment threshold</td><td>USD 100 per payments account (YouTube has its own)</td><td><a href="https://support.google.com/adsense/answer/1709871?hl=en" target="_blank" rel="noopener">AdSense Help — payment thresholds</a></td><td>2026-12-05</td></tr>
+          <tr><td>Payment timing</td><td>Finalized 7th–12th; issued 21st–26th; wire up to 15 business days</td><td><a href="https://support.google.com/adsense/answer/7164703?hl=en" target="_blank" rel="noopener">AdSense Help — payment timelines</a>; <a href="https://support.google.com/youtube/answer/14728151?hl=en" target="_blank" rel="noopener">YouTube — AdSense payment process</a></td><td>2026-12-05</td></tr>
+          <tr><td>US withholding</td><td>0–30% on US-viewer earnings; Korea 10% for copyright royalties (Art. 14(2)); 30% business / 24% worldwide if no tax info</td><td><a href="https://support.google.com/youtube/answer/10391362?hl=en" target="_blank" rel="noopener">YouTube Help — U.S. tax requirements</a>; <a href="https://www.irs.gov/pub/irs-trty/korea.pdf" target="_blank" rel="noopener">IRS — US–Korea treaty</a>; <a href="https://www.irs.gov/pub/irs-lbi/tax-treaty-table-1.pdf" target="_blank" rel="noopener">IRS treaty table 1</a></td><td>2026-12-05</td></tr>
+          <tr><td>Korean receiving fee</td><td>₩5,000–₩10,000 typical; free under $100 at Hana and Shinhan</td><td><a href="https://www.hanabank.com/cont/mall/mall09/mall0906/mall090603/mall09060301/index.jsp" target="_blank" rel="noopener">Hana Bank — service fees</a>; <a href="https://spot.wooribank.com/pot/Dream?withyou=CQPNC0023" target="_blank" rel="noopener">Woori Bank — FX fees</a></td><td>2026-12-05</td></tr>
+          <tr><td>FX receiving spread</td><td>≈0.96–1.0% below the base rate; cash 1.75%</td><td><a href="https://kbthink.com/fx.html" target="_blank" rel="noopener">KB — spread and rates</a>; Korea Eximbank daily base rate</td><td>2026-12-05</td></tr>
+          <tr><td>Intermediary bank fee</td><td>Reported at $15–30 when a correspondent bank is in the route — <b>확인 필요</b>, it is not fixed and no comparison table publishes it</td><td>Your bank's wire screen; not confirmed for the AdSense route</td><td>2026-12-05</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="tbl-note">Two numbers on this page are ours, not anyone's official figure: the implied gross revenue (derived by dividing your creator revenue by the 45% or 55% share) and the country RPM mix you can edit. Everything else is a published rate.</p>
+  </section>
+
+  <section class="section-block">
+    <div class="section-head"><div><h2>How it is calculated</h2><p>Five lines, no hidden step.</p></div></div>
+    <div class="prose">
+      <div class="formula">
+creator = views ÷ 1,000 × <span class="n">RPM</span><br>
+gross   = creator ÷ share&nbsp;&nbsp;(share = 0.45 Shorts / 0.55 long-form)<br>
+usTax   = creator × US share × withholding rate<br>
+netUSD  = (creator − usTax) × (1 − local rate) − fixed fees − % fee<br>
+netKRW  = netUSD × (1 − spread) × <span class="n">USD/KRW</span>
+      </div>
+      <p><strong>RPM is already after YouTube's cut.</strong> That is why the page divides it back out to show the gross: the "YouTube's share" row is an implied figure that makes the 45% visible, not an extra deduction. If you would rather start from advertiser CPM, use the CPM shortcut in step 1 — it multiplies CPM by the share of views that showed an ad and by your creator share.</p>
+      <p><strong>Withholding is proportional to your US audience.</strong> A channel with 8% US viewers pays a tenth of what a US-heavy channel pays at the same rate. The Geo report in Studio gives the split; if you have never looked, 30–40% is a common range for English-language content and under 15% for Korean-language content.</p>
+      <p><strong>Fixed fees are the part people miss.</strong> On a $150 month a $7 receiving fee plus 1% spread costs about $8.50 — 5.7% of the check — while the same fee on a $1,500 month is 0.6%. Small channels are not underpaid by YouTube so much as under-scaled against fixed costs.</p>
+    </div>
+  </section>
+
+  <section class="section-block">
+    <div class="section-head"><div><h2>한국 크리에이터를 위한 메모</h2><p>같은 계산을 원화 기준으로 볼 때 확인할 것.</p></div></div>
+    <div class="prose">
+      <p>Shorts는 크리에이터 몫이 <strong>45%</strong>, 일반 영상은 <strong>55%</strong>입니다. Shorts는 광고가 영상에 붙는 구조가 아니라 피드 광고 수익을 모아 국가별 시청 비중으로 나눈 뒤 45%를 주는 방식이라, 같은 조회수라도 일반 영상보다 훨씬 적습니다.</p>
+      <ul>
+        <li><strong>지급 기준액은 USD 100</strong>이고, 전월 수익은 다음 달 7~12일에 확정되어 21~26일에 지급이 시작됩니다. 100달러에 못 미치면 다음 달로 이월되므로, 고정 송금 수수료는 매달이 아니라 지급될 때 한 번만 나갑니다.</li>
+        <li><strong>미국 원천징수는 미국 시청자분 수익에만</strong> 붙습니다(0~30%). 한국은 저작권 로열티 기준 10%(한·미 조약 14조 2항)이고, 실제 적용 세율은 애드센스 '세금 정보 관리'에 표시됩니다. 세금 정보를 내지 않으면 사업자 계정은 30%, 개인은 전 세계 수익의 24%가 빠질 수 있습니다.</li>
+        <li><strong>국내 은행 수취 수수료</strong>는 보통 건당 5,000~10,000원이고 100달러 이하는 면제하는 은행도 있습니다(하나·신한). 송금 경로에 중계은행이 끼면 그 수수료가 추가로 빠질 수 있는데, 금액이 정해져 있지 않아 은행에 확인해야 합니다.</li>
+        <li><strong>환전 스프레드</strong>는 전신환으로 받아 원화로 바꿀 때 매매기준율보다 약 0.96~1.0% 낮은 환율로 적용됩니다. 현찰 1.75%보다 작지만 금액이 크면 차이가 커집니다.</li>
+        <li><strong>구글은 한국 소득세를 떼지 않습니다.</strong> 흔히 말하는 3.3%는 플랫폼 원천징수가 아니라 내가 준비해야 하는 세금이므로, 위의 'Local income-tax set-aside'에 넣어 실수령을 미리 깎아 두는 편이 안전합니다.</li>
+      </ul>
+      <p>화면의 숫자는 모두 브라우저 안에서만 계산되고 어디에도 전송되지 않습니다.</p>
+    </div>
+  </section>
+
+  <section class="section-block">
+    <div class="section-head"><div><h2>Frequently asked questions</h2><p>Shorts payouts, withholding and the bank.</p></div></div>
+    <div class="faq">
+      <details open>
+        <summary>Is the 45% Shorts share taken before or after music licensing?</summary>
+        <div class="answer"><p>Before you are allocated anything, Shorts Feed ad revenue is pooled and split with music partners. A Short with no music sends all of its associated revenue into the Creator Pool, one track sends half, two tracks send a third. Your allocation is your share of eligible engaged views in each country, and you keep 45% of that allocation — the same 45% whether you used music or not.</p></div>
+      </details>
+      <details>
+        <summary>Why is the amount in my bank so much smaller than the USD figure in YouTube Studio?</summary>
+        <div class="answer"><p>Three things happen between Studio and your account. US withholding is taken from the part of your revenue earned by US viewers, your bank charges a receiving fee for the incoming wire, and the won you get is converted at the bank's telegraphic transfer buying rate, which sits about 1% below the published base rate. On a small monthly payout the fixed wire fee alone can take 5% or more.</p></div>
+      </details>
+      <details>
+        <summary>How much does a Korean bank take to receive an AdSense wire?</summary>
+        <div class="answer"><p>Typically ₩5,000 to ₩10,000 per incoming wire. Hana charges nothing up to $100 and ₩5,000 up to $5,000; Shinhan waives it under $100 and charges ₩10,000 above; Woori charges ₩10,000 at a branch and ₩5,000 through internet banking. An intermediary bank in the payment route can also deduct its own fee, which is not fixed in advance.</p></div>
+      </details>
+      <details>
+        <summary>Does the $100 threshold apply before or after US withholding?</summary>
+        <div class="answer"><p>After. Your AdSense for YouTube balance is built from finalized earnings that already have any US withholding and invalid-traffic adjustments removed. The balance on the 20th has to reach $100 in your account currency, and payment is issued between the 21st and the 26th of that month.</p></div>
+      </details>
+      <details>
+        <summary>Do I pay Korean tax on YouTube ad revenue too?</summary>
+        <div class="answer"><p>Google does not withhold Korean income tax — the only tax taken at source is the US withholding on US-viewer earnings. In Korea the income is reported by you, normally as business or other income on your annual return, so the 3.3% often quoted for platform work is a reserve you set aside, not a deduction you will see on the AdSense statement. Put your own rate in the local tax field.</p></div>
+      </details>
+      <details>
+        <summary>How many views do I need before the wire fee stops eating the payout?</summary>
+        <div class="answer"><p>Divide the fixed fee by your net revenue per view. At a $0.15 Shorts RPM, 10% US withholding on a 35% US audience and a $7 receiving fee, you need about 48,000 views in the month just to clear the fee. The calculator prints this number for your own inputs under “Bank-fee break-even”.</p></div>
+      </details>
+    </div>
+  </section>
+
+  <section class="section-block">
+    <div class="section-head"><div><h2>Next</h2><p>Keep going on the same money.</p></div></div>
+    <div class="related">
+      <a class="rel-card" href="youtube-rpm-calculator.html">
+        <span class="rt">YouTube</span>
+        <h4>Shorts vs long-form RPM</h4>
+        <p>What each format earns per 1,000 views, and how many Shorts views equal one long video.</p>
+        <span class="go">Open calculator →</span>
+      </a>
+      <a class="rel-card" href="twitch-bits-to-usd.html">
+        <span class="rt">Twitch</span>
+        <h4>Bits &amp; subs payout</h4>
+        <p>Streaming instead? What a sub and 100 bits leave after the platform split.</p>
+        <span class="go">Open calculator →</span>
+      </a>
+      <a class="rel-card" href="tiktok-coins-to-usd.html">
+        <span class="rt">TikTok</span>
+        <h4>Coins &amp; diamonds to USD</h4>
+        <p>LIVE gifts converted to dollars, both diamond models compared.</p>
+        <span class="go">Open calculator →</span>
+      </a>
+    </div>
+    <aside class="ad-slot" aria-label="Advertisement">Advertisement<small>Ad space, reserved for AdSense approval</small></aside>
+  </section>
+
+  <section class="section-block">
+    <div class="section-head"><div><h2>Tools for the next upload</h2><p>Two we build and use ourselves.</p></div></div>
+    <div class="promo">
+      <a class="promo-card" href="https://jwrkh0943-ctrl.github.io/shortsafe/" target="_blank" rel="noopener">
+        <span class="pt">Free tool · ShortSafe</span>
+        <h4>Check your Shorts safe zone before you upload</h4>
+        <p>Drop a 9:16 frame, overlay the real YouTube Shorts UI and see whether your hook or caption gets covered. No upload, no login.</p>
+        <span class="pl">Open ShortSafe →</span>
+      </a>
+      <a class="promo-card" href="https://7118239603124.gumroad.com/l/faceless-ai-os/LAUNCH20" target="_blank" rel="noopener">
+        <span class="pt">Guide · $24 (LAUNCH20 → $18)</span>
+        <h4>The Faceless AI Production OS (2026)</h4>
+        <p>The workflow for making narrated, music-cleared videos without appearing on camera — scripting, voice, editing and publishing.</p>
+        <span class="pl">See what is inside →</span>
+      </a>
+    </div>
+    <p class="note-inline" style="margin-top:10px;color:var(--muted)">These are our own products and tools. The guide is paid; ShortSafe is free.</p>
+  </section>
+
+  <div class="disclaimer-box" style="margin-bottom:30px">
+    <b>Disclaimer</b> — MicroCalc is an independent calculator, not affiliated with YouTube, Google or any bank. The 45% and 55% shares, the $100 threshold and the payment dates are official; your withholding rate, bank fee and FX spread are not, and only your AdSense payment settings and your bank's wire screen can confirm them. This is not tax advice.
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="more-tools">
+      <h4>More free tools &amp; creator kits</h4>
+      <div class="mt-links">
+        <a href="https://jwrkh0943-ctrl.github.io/aicalc/ai-voice-cost-calculator.html" target="_blank" rel="noopener">AI voice &amp; dubbing costs</a>
+        <a href="https://jwrkh0943-ctrl.github.io/voiceready/" target="_blank" rel="noopener">VoiceReady script doctor</a>
+        <a href="https://jwrkh0943-ctrl.github.io/shortsafe/" target="_blank" rel="noopener">ShortSafe safe-zone checker</a>
+        <a href="https://jwrkh0943-ctrl.github.io/b2b-calc/" target="_blank" rel="noopener">B2B calculators — payroll, global hiring, field-service margin</a>
+        <a class="mt-book" href="https://www.amazon.com/dp/B0H2Q6L377" target="_blank" rel="noopener">Kindle · The 3-Second Hook &amp; Safe-Zone Playbook</a>
+        <a href="https://www.youtube.com/@1min_finds_lab" target="_blank" rel="noopener">YouTube · 1Min Finds Lab</a>
+        <a href="https://7118239603124.gumroad.com/l/printable-logic-puzzles" target="_blank" rel="noopener">Printable Logic Puzzles (PDF) — $6.99</a>
+        <a href="https://jwrkh0943-ctrl.github.io/" target="_blank" rel="noopener">All free tools</a>
+      </div>
+    </div>
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">∑</span><span class="brand-name">Micro<b>Calc</b></span></a>
+        <p class="foot-about">Free calculators for people who sell and create online. Every number is computed in your browser — no accounts, no uploads, no tracking of your figures.</p>
+      </div>
+      <div>
+        <h4>Calculators</h4>
+        <a href="etsy-fee-calculator.html">Etsy fees &amp; profit</a>
+        <a href="pod-margin-calculator.html">Print-on-demand margin</a>
+        <a href="twitch-bits-to-usd.html">Twitch bits &amp; subs</a>
+        <a href="tiktok-coins-to-usd.html">TikTok coins &amp; diamonds</a>
+        <a href="youtube-rpm-calculator.html">YouTube RPM</a>
+        <a href="youtube-shorts-payout-calculator.html">Shorts payout to bank</a>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <a href="index.html#about">About</a>
+        <a href="index.html#how">How the numbers work</a>
+        <a href="index.html#privacy">Privacy policy</a>
+        <a href="index.html#disclaimer">Disclaimer</a>
+      </div>
+    </div>
+    <p class="foot-note">© <span id="year">2026</span> MicroCalc. Shares, thresholds and payment dates were checked against YouTube and AdSense documentation on 5 December 2026 and can change. Not affiliated with YouTube, Google, Etsy, Twitch, TikTok, Printful or Printify.</p>
+  </div>
+</footer>
+
+<script src="app.js?v=20261130"></script>
+<script src="yt-payout.js?v=20261205"></script>
+<script src="https://jwrkh0943-ctrl.github.io/report-share.js" data-lang="en" data-report-target="#resultCard" data-report-title="YouTube Shorts payout to bank" data-embed-height="1180" data-cta-href="https://7118239603124.gumroad.com/l/faceless-ai-os/LAUNCH20" data-cta-label="Faceless AI OS kit" data-cta-note="Gumroad · $24"></script>
+</body>
+</html>
