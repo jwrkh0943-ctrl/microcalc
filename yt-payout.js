@@ -153,6 +153,13 @@
       : NaN;
     document.getElementById('beRpm').textContent = isFinite(rpmBe) ? '$' + rpmBe.toFixed(2) + ' RPM' : '—';
     document.getElementById('beRev').textContent = fUSD(minUSD);
+    var beTh = document.getElementById('beThreshold');
+    if (beTh) {
+      var remaining = Math.max(0, 100 - Math.max(0, M.num('balance')));
+      if (remaining <= 0) beTh.textContent = 'met';
+      else if (monthly <= 0) beTh.textContent = fUSD(remaining);
+      else beTh.textContent = fUSD(remaining) + ' · ' + (remaining / monthly).toFixed(1) + ' mo';
+    }
     document.getElementById('beCost').textContent = r.netUSD > 0
       ? ((1 - r.netUSD / r.beforeBank) * 100).toFixed(1) + '%'
       : '—';
