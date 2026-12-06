@@ -1,6 +1,6 @@
 # MicroCalc — Creator & Seller Calculators
 
-Live: https://jwrkh0943-ctrl.github.io/microcalc/
+Live: https://rulecalc.io/microcalc/
 
 Seven free, no-signup calculators for creator and seller economics. Static HTML/CSS/JS on GitHub Pages;
 every calculation runs in the browser and no input is sent anywhere.
