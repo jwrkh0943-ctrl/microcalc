@@ -1,0 +1,56 @@
+/* Canonical site navigation - 2026-12-06.
+   One identical menu on every page of this site: the current page stays in the list
+   (aria-current) so the menu never loses an item. No horizontal scrolling; narrow
+   screens put the menu on its own full-width row that wraps, and the header stops
+   sticking so the extra rows scroll away. Touch targets are at least 40px tall. */
+header.site-header .head-inner,
+header.site-header .header-inner,
+header.site .site-inner{display:flex;align-items:center;gap:14px;flex-wrap:nowrap;min-height:0}
+
+header.site-header nav.nav,
+header.site nav.top,
+header.site-header .header-inner nav.nav{
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;
+  gap:2px 8px;margin-left:auto;padding:0;overflow:visible;min-width:0;
+  font-size:13px;position:static;height:auto;max-height:none}
+
+header.site-header nav.nav a,
+header.site nav.top a,
+header.site-header .header-inner nav.nav a{
+  display:inline-flex;align-items:center;min-height:40px;padding:0 8px;
+  border-radius:8px;white-space:nowrap;flex:0 0 auto;font-size:13px;line-height:1.2}
+
+header.site-header nav.nav a[aria-current="page"],
+header.site nav.top a[aria-current="page"],
+header.site-header .header-inner nav.nav a[aria-current="page"]{
+  background-color:rgba(128,128,128,.16);font-weight:700}
+
+header.site-header nav.nav a.opt,
+header.site nav.top a.opt{display:inline-flex}
+
+@media (max-width:860px){
+  header.site-header,
+  header.site{position:static;top:auto}
+  header.site-header .head-inner,
+  header.site-header .header-inner,
+  header.site .site-inner{flex-wrap:wrap;row-gap:0}
+  header.site-header nav.nav,
+  header.site nav.top,
+  header.site-header .header-inner nav.nav{
+    order:3;flex:1 0 100%;justify-content:flex-start;margin-left:0;
+    gap:0 2px;padding-bottom:2px;font-size:12.5px}
+  header.site-header nav.nav a,
+  header.site nav.top a,
+  header.site-header .header-inner nav.nav a{
+    min-height:42px;padding:0 7px;font-size:12.5px}
+}
+
+@media (max-width:420px){
+  header.site-header .brand .brand-mark,
+  header.site-header .brand .mark{display:inline-flex}
+}
+
+@media print{
+  header.site-header nav.nav,
+  header.site nav.top{display:none!important}
+}
